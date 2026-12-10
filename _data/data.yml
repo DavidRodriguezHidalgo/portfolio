@@ -106,6 +106,15 @@ experience:
 
 # Projects
 projects:
+  - title: Relay Hub
+    link: https://github.com/DavidRodriguezHidalgo/relay-hub
+    details: >
+      Personal open-source macOS app, shaped like an office floor, that launches Claude Code agents on
+      Jira issues or free-form briefs and lets you answer their questions and permission requests from one
+      window. It also tracks your open pull requests with their CI state and reminds you of upcoming
+      meetings from macOS Calendar. Built with TypeScript and Electron, plus a Swift calendar helper.
+    contributions: Designed and built it end to end, including agents that fix a pull request's failing CI.
+
   - title: Northgate Arinso (NGA)
     link: http://www.ngahr.com
     details: >
