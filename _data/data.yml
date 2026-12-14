@@ -22,12 +22,13 @@ languages:
   - idiom: English
 
 education:
-  - degree: Degree in Computer Science – Information system specialization
-    time: 2008-2014
-    university: Granada University, Granada Spain
   - degree: AI Fluency for builders – course completion badge
     time: 2026
     university: Claude Academy
+    link: https://academy.claude.com/verify/41868cc5fa1121df1066f806aafa06a4
+  - degree: Degree in Computer Science – Information system specialization
+    time: 2008-2014
+    university: Granada University, Granada Spain
 
 skills:
   - category: Languages
